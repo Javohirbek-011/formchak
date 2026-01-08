@@ -1,0 +1,152 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    text-decoration: none;
+}
+
+:root{
+    --Primary-color:#7C2AE8;
+    --Secondary-color:#F3DDF4;
+}
+.container{
+    width: 100%;
+    height: 100vh;
+    background-color: var(--Primary-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container > .section{
+    width: 70%;
+    height: 70vh;
+    box-shadow: 0 0 20px 10px rgb(104, 74, 133);
+    display: flex;
+}
+/*  Left section div start   */
+
+.container > .section > .section_login{
+    width: 50%;
+    background-color: white;
+}
+
+.container > .section > .section_login > .section_login_text{
+    width: 90%;
+    height: 90%;
+    margin: 25px auto;
+}
+.container > .section > .section_login > .section_login_text > h2{
+    color: var(--Primary-color);
+}
+.container > .section > .section_login > .section_login_text > hr{
+    width: 20px;
+    height: 3px;
+    background-color: var(--Primary-color);
+    border: none;
+    margin-bottom: 50px;
+}
+
+.container > .section > .section_login > .section_login_text > form{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+.container > .section > .section_login > .section_login_text > form > input{
+    padding: 15px 45px;
+    font-size: 18px;
+    color: var(--Primary-color);
+    font-weight: bold;
+    border: none;
+    outline: none;
+    border-bottom: 2px solid var(--Primary-color);
+
+}
+.container > .section > .section_login > .section_login_text > form > input::placeholder{
+    color: var(--Primary-color);
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.container > .section > .section_login > .section_login_text > form >a{
+    margin-top: 20px;
+    color: var(--Primary-color);
+    font-size: 18px;
+    font-weight: bold;
+}
+.container > .section > .section_login > .section_login_text > form > input:nth-child(4){
+    margin-top: 20px;
+}
+.container > .section > .section_login > .section_login_text > form > input:nth-child(8){
+    background-color: var(--Primary-color);
+    color: var(--Secondary-color);
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+.container > .section > .section_login > .section_login_text > form > .fa-envelope{
+    position: absolute;
+    top: 11px;
+    font-size: 25px;
+    color: var(--Primary-color);
+}
+.container > .section > .section_login > .section_login_text > form > .fa-lock{
+    position: absolute;
+    top: 80px;
+    font-size: 25px;
+    color: var(--Primary-color);
+}
+
+.container > .section > .section_login > .section_login_text > form > span{
+    position: absolute;
+    left: 95%;
+    top: 10px;
+}
+
+.container > .section > .section_login > .section_login_text > form > span i{
+    font-size: 25px;
+}
+.container > .section > .section_login > .section_login_text > form > span:nth-child(5){
+    position: absolute;
+    left: 95%;
+    top: 80px;
+}
+.container > .section > .section_login > .section_login_text > .login_footer_text{
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+    font-size: 18px;
+    font-weight: bold;
+}
+.container > .section > .section_login > .section_login_text > .login_footer_text > a{
+    color: var(--Primary-color);
+}
+.container > .section > .section_login > .section_login_text > .login_footer_text > p{
+    color:rgb(116, 109, 109);
+}
+
+/*  Right section div start   */
+
+.container > .section > .section_text{
+    width: 50%;
+    height: 100%;
+    text-align: center;
+    background: url("../images/1.webp") no-repeat;
+    background-size: cover;
+    background-position: center;
+
+}
+.container > .section > .section_text > .section_text_color{
+    width: 100%;
+    height: 100%;
+    background-color: #7c2ae86c;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.container > .section > .section_text > .section_text_color >  h1{
+    font-size: 40px;
+}
+.container > .section > .section_text > .section_text_color >  h1,h3{
+    color:var(--Secondary-color) ;
+}
